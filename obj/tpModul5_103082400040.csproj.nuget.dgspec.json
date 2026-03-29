@@ -1,15 +1,15 @@
 {
   "format": 1,
   "restore": {
-    "C:\\SEMESTER 4\\KPL\\tpModul5_103082400040\\tpModul5_103082400040.csproj": {}
+    "C:\\SEMESTER 4\\KPL\\tpmodul5_103082400040\\tpModul5_103082400040.csproj": {}
   },
   "projects": {
-    "C:\\SEMESTER 4\\KPL\\tpModul5_103082400040\\tpModul5_103082400040.csproj": {
+    "C:\\SEMESTER 4\\KPL\\tpmodul5_103082400040\\tpModul5_103082400040.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\SEMESTER 4\\KPL\\tpModul5_103082400040\\tpModul5_103082400040.csproj",
+        "projectUniqueName": "C:\\SEMESTER 4\\KPL\\tpmodul5_103082400040\\tpModul5_103082400040.csproj",
         "projectName": "tpModul5_103082400040",
-        "projectPath": "C:\\SEMESTER 4\\KPL\\tpModul5_103082400040\\tpModul5_103082400040.csproj",
+        "projectPath": "C:\\SEMESTER 4\\KPL\\tpmodul5_103082400040\\tpModul5_103082400040.csproj",
         "packagesPath": "C:\\Users\\LENOVO\\.nuget\\packages\\",
         "outputPath": "C:\\SEMESTER 4\\KPL\\tpModul5_103082400040\\obj\\",
         "projectStyle": "PackageReference",
